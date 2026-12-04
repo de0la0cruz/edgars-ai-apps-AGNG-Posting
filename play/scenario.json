@@ -1,0 +1,20 @@
+{
+  "slug": "agng-posting",
+  "clone_self": true,
+  "base_url": "http://127.0.0.1:8899",
+  "start": [
+    {"name": "agng-posting-app", "cmd": ["python3", "app.py", "--port", "8899"], "cwd": "{app}",
+     "env": {"AGNG_HOST": "{host}"}, "port": 8899, "ready_url": "http://127.0.0.1:8899/api/state", "timeout": 90}
+  ],
+  "goal": "Use the AGNG Posting app as its owner, read-only: open the app page, read the state and confirm dispatch and live posting are both off in this test copy, list the docs, read the help doc, and read the current SOP doc. Say done after reading the SOP.",
+  "required": ["open_app", "view_state", "list_docs", "read_help", "read_sop"],
+  "max_steps": 12,
+  "actions": {
+    "open_app": {"describe": "open the AGNG Posting app page", "method": "GET", "path": "/", "expect": {"contains": ["<title>AGNG Posting</title>"]}},
+    "view_state": {"describe": "read the app state (queues, platforms, control flags)", "method": "GET", "path": "/api/state", "expect": {"json": {"control.dispatch_on": false, "control.live": false, "this_host": "*"}}},
+    "list_docs": {"describe": "list the app's docs", "method": "GET", "path": "/api/docs", "expect": {"json": {"0": "*"}}},
+    "read_help": {"describe": "read the HELP doc", "method": "GET", "path": "/api/doc/HELP.md", "expect": {"status": [200]}},
+    "read_sop": {"describe": "read the current SOP doc", "method": "GET", "path": "/api/doc/SOP_CURRENT.md", "expect": {"status": [200]}},
+    "read_schedule_rules": {"describe": "read the schedule rules doc", "method": "GET", "path": "/api/doc/SCHEDULE_RULES.md", "expect": {"status": [200]}}
+  }
+}
