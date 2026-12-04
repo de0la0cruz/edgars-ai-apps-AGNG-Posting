@@ -1,0 +1,28 @@
+# AGNG-Posting local git tree (Studio canonical). Code + docs + config templates only.
+# Runtime state, queues, sign-in helpers, captures and per-host files stay on disk, never in git.
+state/
+inbox/
+outbox/
+signin/
+screenshots/
+continuations/
+data/
+relay/
+config/HOST
+*.bak
+*.bak-*
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.netrc
+*cookie*
+*token*
+*secret*
+*password*
+*credential*

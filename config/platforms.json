@@ -1,0 +1,149 @@
+{
+ "order": [
+  "x",
+  "facebook",
+  "instagram_pure_atheologist",
+  "instagram_edgar.dela.cruz",
+  "threads",
+  "bluesky",
+  "truthsocial",
+  "youtube"
+ ],
+ "platforms": {
+  "x": {
+   "label": "X",
+   "account": "@pornotheologist",
+   "profile_url": "https://x.com/pornotheologist",
+   "host": "mini",
+   "adapter": "codex_chrome",
+   "enabled": true,
+   "min_interval_min": 8,
+   "vm_from": 134,
+   "text": "x",
+   "paused_file": [
+    "~/tmp/vm-posts/codex/paused.txt",
+    "x"
+   ],
+   "queue_file": "~/tmp/vm-posts/codex/queue2.txt"
+  },
+  "facebook": {
+   "label": "Facebook",
+   "account": "AntiGod NotGod",
+   "profile_url": "https://www.facebook.com/",
+   "host": "mini",
+   "adapter": "codex_chrome",
+   "enabled": true,
+   "min_interval_min": 8,
+   "vm_from": 133,
+   "text": "full",
+   "after": [
+    "x"
+   ],
+   "after_files": [
+    "~/tmp/vm-posts/codex-fb/mini_done.txt"
+   ],
+   "lane_job_pid": "~/tmp/vm-posts/codex-fb/current_job.pid",
+   "queue_file": "~/tmp/vm-posts/codex-fb/queue_126plus.txt"
+  },
+  "instagram_pure_atheologist": {
+   "label": "Instagram @pure_atheologist",
+   "account": "@pure_atheologist",
+   "profile_url": "https://www.instagram.com/pure_atheologist/",
+   "host": "studio",
+   "adapter": "codex_chrome",
+   "enabled": true,
+   "min_interval_min": 10,
+   "vm_from": 134,
+   "text": "ig",
+   "login": "Studio Chrome, signed in as @pure_atheologist (moved 9:05 AM ET, Edgar t3602u; Mini Chrome is now @edgar.dela.cruz)",
+   "after": [],
+   "paused_file": [
+    "~/tmp/vm-posts/codex/paused.txt",
+    "ig"
+   ],
+   "queue_file": "~/tmp/vm-posts/codex/queue2.txt",
+   "after_files": []
+  },
+  "instagram_edgar.dela.cruz": {
+   "label": "Instagram @edgar.dela.cruz",
+   "account": "@edgar.dela.cruz",
+   "profile_url": "https://www.instagram.com/edgar.dela.cruz/",
+   "host": "mini",
+   "adapter": "codex_chrome",
+   "enabled": true,
+   "min_interval_min": 10,
+   "vm_from": 116,
+   "text": "ig",
+   "disabled_reason": "",
+   "login": "Mini Chrome, signed in as @edgar.dela.cruz (app saw it 8:53 AM ET; Edgar t3602u)",
+   "after": [],
+   "after_files": [],
+   "queue_file": "~/tmp/vm-posts/codex-ig-edgar/queue_116plus.txt"
+  },
+  "bluesky": {
+   "label": "Bluesky",
+   "account": "edgarinthemoment.bsky.social",
+   "profile_url": "https://bsky.app/profile/edgarinthemoment.bsky.social",
+   "host": "studio",
+   "adapter": "bsky_api",
+   "enabled": true,
+   "min_interval_min": 2,
+   "vm_from": 1,
+   "text": "bsky"
+  },
+  "youtube": {
+   "label": "YouTube",
+   "account": "@Daidalos_Zeus",
+   "channel_id": "UCu8m4hZOpTtpmazTa3WffRg",
+   "profile_url": "https://www.youtube.com/channel/UCu8m4hZOpTtpmazTa3WffRg",
+   "host": "studio",
+   "adapter": "codex_chrome",
+   "enabled": true,
+   "min_interval_min": 10,
+   "vm_from": 109,
+   "text": "yt",
+   "never_click_verify": true
+  },
+  "threads": {
+   "label": "Threads",
+   "account": "@pure_atheologist",
+   "profile_url": "https://www.threads.com/@pure_atheologist",
+   "host": "mini",
+   "adapter": "codex_chrome",
+   "enabled": true,
+   "min_interval_min": 8,
+   "vm_from": 134,
+   "text": "threads",
+   "max_video_s": 300,
+   "long_video": "text_only_thread",
+   "after": [
+    "x"
+   ],
+   "paused_file": [
+    "~/tmp/vm-posts/codex/paused.txt",
+    "threads"
+   ],
+   "queue_file": "~/tmp/vm-posts/codex/queue2.txt"
+  },
+  "truthsocial": {
+   "label": "Truth Social",
+   "account": "@daidalos",
+   "profile_url": "https://truthsocial.com/@daidalos",
+   "host": "mini",
+   "adapter": "codex_chrome",
+   "enabled": false,
+   "disabled_reason": "Ported to the Mini (part 1, et cetera, no replies). Enabled per lane at cut-over.",
+   "min_interval_min": 6,
+   "vm_from": 132,
+   "text": "truth",
+   "after": [
+    "facebook"
+   ],
+   "after_files": [
+    "~/tmp/vm-posts/codex-fb/driver_done.txt"
+   ],
+   "lane_job_pid": "~/tmp/vm-posts/codex-truth/current_job.pid",
+   "queue_file": "~/tmp/vm-posts/codex-truth/queue_126plus.txt"
+  }
+ }
+}

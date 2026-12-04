@@ -1,0 +1,84 @@
+{
+ "as_of": "2026-11-26T07:45-05:00",
+ "order": [
+  "x",
+  "facebook",
+  "instagram_pure_atheologist",
+  "instagram_edgar.dela.cruz",
+  "threads",
+  "bluesky",
+  "truthsocial",
+  "youtube"
+ ],
+ "active_now": [
+  "x",
+  "facebook",
+  "instagram_pure_atheologist",
+  "instagram_edgar.dela.cruz",
+  "threads",
+  "truthsocial"
+ ],
+ "limited_until_tonight": [
+  "bluesky",
+  "youtube"
+ ],
+ "holds": [
+  91,
+  99,
+  119
+ ],
+ "batch": {
+  "posts": 100,
+  "break_hours": 8,
+  "batch1_cap": 200,
+  "after_batch1_break_days": 6
+ },
+ "reconcile_every": 10,
+ "threads": {
+  "long_video": "text_only_thread",
+  "max_video_s": 300,
+  "during_pause": "resume"
+ },
+ "truthsocial": {
+  "mode": "part1_only",
+  "cut": "et cetera",
+  "replies": false
+ },
+ "instagram": {
+  "cut": "et cetera",
+  "login": "Continue with Facebook (owner)"
+ },
+ "youtube": {
+  "never_click_verify": true
+ },
+ "captions": {
+  "verbatim": true,
+  "hashtags": false,
+  "anonymize_only": [
+   "Lionel",
+   "Samantha",
+   "Christine Stevens",
+   "Judge Tricia Dare"
+  ]
+ },
+ "visuals": {
+  "style": "artsy",
+  "nudity": false,
+  "never_show": [
+   "Lionel",
+   "Samantha",
+   "Christine Stevens",
+   "Judge Tricia Dare",
+   "Joy Dominick"
+  ],
+  "video_height": 1080
+ },
+ "safety": {
+  "stop_platform_on_any_warning": true,
+  "idscan_prepost": true,
+  "no_passwords_or_tokens": true,
+  "mini_disk_floor_gb": 5,
+  "one_lane_per_chrome_profile": true
+ },
+ "reporting": "rundown: per memo, every platform with link or reason, sequential, only when complete"
+}

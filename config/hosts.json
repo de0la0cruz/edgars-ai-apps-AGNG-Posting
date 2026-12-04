@@ -1,0 +1,284 @@
+{
+ "master": "studio",
+ "hosts": {
+  "studio": {
+   "label": "Mac Studio",
+   "port": 8787,
+   "app_dir": "~/Desktop/AGNG-Posting",
+   "codex": "~/.local/bin/codex",
+   "ffprobe": "/opt/homebrew/bin/ffprobe",
+   "packs": [
+    "~/tmp/vm-posts/agng-cache",
+    "~/tmp/vm-posts/pack-more/batch",
+    "~/tmp/vm-posts/codex-fb/batch"
+   ],
+   "rhizome": [
+    "~/tmp/rhizome100",
+    "~/tmp/rhizome100-inventory"
+   ],
+   "ledgers": [
+    "~/tmp/vm-posts/codex-fb/all_results.jsonl",
+    "~/tmp/vm-posts/codex-fb/claims.jsonl",
+    "~/tmp/vm-posts/codex-fb/posted_box_sync.jsonl",
+    "~/tmp/vm-posts/codex-truth/all_results.jsonl",
+    "~/tmp/vm-posts/codex-truth/posted.jsonl",
+    "~/tmp/vm-posts/codex-ig-edgar/*.jsonl",
+    "~/tmp/rhizome*/*results*.jsonl",
+    "~/tmp/rhizome*/*posted*.jsonl",
+    "~/tmp/vm-posts/codex-truth/tr*p1_results.jsonl",
+    "~/tmp/vm-posts/codex-fb/fb*_results.jsonl"
+   ],
+   "lanes": {
+    "studio-facebook": {
+     "dir": "~/tmp/vm-posts/codex-fb",
+     "pidfile": "driver_fbfrontier.pid",
+     "match": "driver_fbfrontier.sh",
+     "platforms": [
+      "facebook"
+     ]
+    },
+    "studio-truth": {
+     "dir": "~/tmp/vm-posts/codex-truth",
+     "pidfile": "driver_truth_p1.pid",
+     "match": "driver_truth",
+     "platforms": [
+      "truthsocial"
+     ]
+    },
+    "studio-rhizome-fb": {
+     "dir": "~/tmp/rhizome-posts-fb",
+     "pidfile": "",
+     "match": "rhizome-posts-fb",
+     "platforms": [
+      "facebook"
+     ],
+     "owner": "Rhizome lane (agent)"
+    },
+    "studio-fb132": {
+     "dir": "~/tmp/vm-posts/codex-fb",
+     "pidfile": "driver_fb132.pid",
+     "match": "driver_fb132.sh",
+     "platforms": [
+      "facebook"
+     ]
+    },
+    "studio-ig-edgar": {
+     "dir": "~/tmp/vm-posts/codex-ig-edgar",
+     "pidfile": "driver_edgar.pid",
+     "match": "driver_edgar.sh",
+     "platforms": [
+      "instagram_edgar.dela.cruz"
+     ]
+    },
+    "studio-mini-done-recv": {
+     "dir": "~/tmp/vm-posts/codex-fb",
+     "pidfile": "mini_done_recv.pid",
+     "match": "mini_done_recv.py",
+     "platforms": []
+    }
+   },
+   "chrome_holder": "~/tmp/vm-posts/studio_chrome.holder",
+   "disk_floor_gb": 5,
+   "rhizome_packs": [
+    "~/tmp/rhizome-posts-fb/batch"
+   ],
+   "scan_dir": "~/tmp/vm-posts/codex/held/scan-results",
+   "held_files": [
+    "~/tmp/vm-posts/codex-fb/held_ids.txt",
+    "~/tmp/vm-posts/codex-ig-edgar/held_ids.txt",
+    "~/tmp/vm-posts/codex-truth/held_ids.txt",
+    "~/tmp/vm-posts/codex/held_ids.txt"
+   ],
+   "compat_done": [
+    {
+     "file": "~/tmp/vm-posts/codex-fb/driver_done.txt",
+     "platforms": [
+      "facebook"
+     ]
+    },
+    {
+     "file": "~/tmp/vm-posts/codex-truth/driver_done.txt",
+     "platforms": [
+      "truthsocial"
+     ]
+    },
+    {
+     "file": "~/tmp/vm-posts/codex-ig-edgar/driver_done.txt",
+     "platforms": [
+      "instagram_edgar.dela.cruz"
+     ]
+    }
+   ],
+   "truth_packs": [
+    "~/tmp/vm-posts/codex-truth/batch",
+    "~/tmp/vm-posts/pack-more/batch"
+   ],
+   "queue_urls": "~/tmp/vm-posts/codex/queue2.txt",
+   "pack_cache": "~/tmp/vm-posts/agng-cache"
+  },
+  "mini": {
+   "label": "Mac Mini",
+   "port": 8789,
+   "app_dir": "~/Desktop/AGNG-Posting",
+   "codex": "~/.local/bin/codex",
+   "ffprobe": "/opt/homebrew/bin/ffprobe",
+   "packs": [
+    "~/tmp/vm-posts/batch",
+    "~/tmp/vm-posts/codex-fb/batch",
+    "~/tmp/vm-posts/codex-truth/batch"
+   ],
+   "queue_urls": "~/tmp/vm-posts/codex/queue2.txt",
+   "rhizome": [
+    "~/tmp/rhizome100"
+   ],
+   "ledgers": [
+    "~/tmp/vm-posts/codex/all_results.jsonl",
+    "~/tmp/rhizome*/*results*.jsonl",
+    "~/tmp/rhizome*/*posted*.jsonl",
+    "~/tmp/vm-posts/codex/m*_results.jsonl",
+    "~/tmp/vm-posts/codex-fb/all_results.jsonl",
+    "~/tmp/vm-posts/codex-fb/fb*_results.jsonl",
+    "~/tmp/vm-posts/codex-truth/all_results.jsonl",
+    "~/tmp/vm-posts/codex-truth/tr*p1_results.jsonl",
+    "~/tmp/vm-posts/codex-fb/posted.jsonl",
+    "~/tmp/vm-posts/codex-truth/posted.jsonl",
+    "~/tmp/vm-posts/codex-ig-edgar/iged*_results.jsonl"
+   ],
+   "lanes": {
+    "mini-driver2": {
+     "dir": "~/tmp/vm-posts/codex",
+     "pidfile": "driver2.live.pid",
+     "match": "driver2.sh",
+     "platforms": [
+      "x",
+      "instagram_pure_atheologist",
+      "threads"
+     ]
+    },
+    "mini-rhizome": {
+     "dir": "~/tmp/rhizome-posts",
+     "pidfile": "",
+     "match": "tmp/rhizome-posts",
+     "platforms": [
+      "x",
+      "instagram_pure_atheologist",
+      "threads"
+     ],
+     "owner": "Rhizome lane (agent)"
+    },
+    "mini-done-sync": {
+     "dir": "~/tmp/vm-posts/codex",
+     "pidfile": "",
+     "match": "sync_mini_done.sh",
+     "platforms": []
+    },
+    "mini-fb": {
+     "dir": "~/tmp/vm-posts/codex-fb",
+     "pidfile": "driver_fb132.pid",
+     "match": "codex-fb/driver_fb",
+     "platforms": [
+      "facebook"
+     ]
+    },
+    "mini-truth": {
+     "dir": "~/tmp/vm-posts/codex-truth",
+     "pidfile": "driver_truth_p1.pid",
+     "match": "codex-truth/driver_truth",
+     "platforms": [
+      "truthsocial"
+     ]
+    }
+   },
+   "disk_floor_gb": 5,
+   "rhizome_packs": [
+    "~/tmp/rhizome-posts/batch"
+   ],
+   "driver_lock": "~/Desktop/grokbot_publish_20261109/DRIVER.lock",
+   "pack_cache": "~/tmp/vm-posts/batch",
+   "scan_dir": "~/tmp/vm-posts/codex/held/scan-results",
+   "held_files": [
+    "~/tmp/vm-posts/codex-fb/held_ids.txt",
+    "~/tmp/vm-posts/codex-ig-edgar/held_ids.txt",
+    "~/tmp/vm-posts/codex-truth/held_ids.txt",
+    "~/tmp/vm-posts/codex/held_ids.txt"
+   ],
+   "compat_done": [
+    {
+     "file": "~/tmp/vm-posts/codex/driver_done.txt",
+     "platforms": [
+      "x",
+      "threads"
+     ],
+     "cleanup_pack": true
+    },
+    {
+     "file": "~/tmp/vm-posts/codex-fb/driver_done.txt",
+     "platforms": [
+      "facebook"
+     ]
+    },
+    {
+     "file": "~/tmp/vm-posts/codex-truth/driver_done.txt",
+     "platforms": [
+      "truthsocial"
+     ]
+    },
+    {
+     "file": "~/tmp/vm-posts/codex-ig-edgar/driver_done.txt",
+     "platforms": [
+      "instagram_edgar.dela.cruz"
+     ]
+    }
+   ],
+   "chrome_holder": "~/tmp/vm-posts/mini_chrome.holder",
+   "truth_packs": [
+    "~/tmp/vm-posts/codex-truth/batch"
+   ],
+   "truth_stage": "~/tmp/vm-posts/codex-truth/stage_pack.sh"
+  },
+  "box": {
+   "label": "Box (agent mirror)",
+   "port": 8788,
+   "app_dir": "/workspace/agng-posting",
+   "packs": [
+    "/workspace/ig-edgar-catchup"
+   ],
+   "rhizome": [
+    "/workspace/rhizome100"
+   ],
+   "ledgers": [
+    "/workspace/voice-memo-posts/posted.jsonl",
+    "/workspace/rhizome*/*results*.jsonl",
+    "/workspace/rhizome*/*posted*.jsonl"
+   ],
+   "lanes": {
+    "box-bluesky": {
+     "dir": "/workspace/voice-memo-posts/logs",
+     "pidfile": "driver_bsky.pid",
+     "match": "driver_bsky.sh",
+     "platforms": [
+      "bluesky"
+     ]
+    }
+   },
+   "disk_floor_gb": 5,
+   "rhizome_packs": []
+  },
+  "air": {
+   "label": "MacBook Air (overflow / backup only)",
+   "port": 8791,
+   "app_dir": "~/AGNG-Posting-App/current/app",
+   "packs": [],
+   "rhizome": [],
+   "ledgers": [],
+   "lanes": {},
+   "disk_floor_gb": 3,
+   "roles": [
+    "overflow",
+    "backup"
+   ],
+   "gui": false,
+   "note": "Background shell and file copy only. Never unlock the screen; never run Chrome lanes here."
+  }
+ }
+}

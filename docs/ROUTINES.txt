@@ -1,0 +1,12 @@
+Routines known to the agent on Nov 25, 2026, 8:20 PM ET (read from the agent's notes; the agent cannot export routine definitions as files).
+AGNG Posting does not create, pause, resume or change any routine.
+
+voice-memo-progress (was voice-memo-progress-5min)  every 20 minutes (changed from 5 at 8:16 PM ET)  relays posting progress into the chat
+24/7 voice-memo posting watcher                     PAUSED at Edgar's request (t3499u)               restarted stalled lanes
+explainer-video-progress                            enabled                                           to be deleted when Edgar confirms (deletion was refused on a hidden turn)
+youtube-reels-resume-nov25                          PAUSED
+Face loop                                           every 20 minutes, weekdays 8 AM–midnight ET
+REGEX canon-jobs watch (REGEX bot's own routine)    asked REGEX to slow to every 30 minutes
+Capp0 audit check                                   periodic audit relay (reported 8:19 PM ET)
+
+With AGNG Posting, the progress routines can be replaced by one slow sync routine (see README › Recurring sync routine).
