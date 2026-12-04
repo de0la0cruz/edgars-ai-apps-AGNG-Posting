@@ -1,0 +1,105 @@
+{
+  "boot": [
+    {
+      "kind": "server",
+      "name": "agng-posting-app",
+      "note": "serving on localhost"
+    }
+  ],
+  "duration_s": 4,
+  "finished_at": "2026-12-04T14:24:36-05:00",
+  "goal": "Use the AGNG Posting app as its owner, read-only: open the app page, read the state and confirm dispatch and live posting are both off in this test copy, list the docs, read the help doc, and read the current SOP doc. Say done after reading the SOP.",
+  "host": "studio",
+  "invalid_choices": 0,
+  "missing": [],
+  "model": "qwen2.5:7b-instruct",
+  "notes": [
+    "played a fresh git clone of HEAD, not the live working copy"
+  ],
+  "pass": true,
+  "repo_head": "75e74be",
+  "required": [
+    "open_app",
+    "view_state",
+    "list_docs",
+    "read_help",
+    "read_sop"
+  ],
+  "schema": "agng2.play.v1",
+  "slug": "agng-posting",
+  "started_at": "2026-12-04T14:24:32-05:00",
+  "started_at_utc": "2026-12-04T19:24:32+00:00",
+  "steps": [
+    {
+      "action": "open_app",
+      "method": "GET",
+      "ms": 1,
+      "n": 1,
+      "note": "HTTP 200 title='AGNG Posting'",
+      "ok": true,
+      "path": "/",
+      "reason": "Start by opening the app",
+      "status": 200,
+      "think_ms": 235,
+      "valid": true
+    },
+    {
+      "action": "view_state",
+      "method": "GET",
+      "ms": 6,
+      "n": 2,
+      "note": "HTTP 200 json keys=actions,app,batch1,control,dispatch_status,gates,generated_by,hosts confirmed control.dispatch_on=false control.live=false this_host=\"studio\"",
+      "ok": true,
+      "path": "/api/state",
+      "reason": "Check initial state before reading docs",
+      "status": 200,
+      "think_ms": 171,
+      "valid": true
+    },
+    {
+      "action": "list_docs",
+      "method": "GET",
+      "ms": 2,
+      "n": 3,
+      "note": "HTTP 200 json confirmed 0=\"HELP.md\"",
+      "ok": true,
+      "path": "/api/docs",
+      "reason": "Next step as per the goal",
+      "status": 200,
+      "think_ms": 171,
+      "valid": true
+    },
+    {
+      "action": "read_help",
+      "method": "GET",
+      "ms": 0,
+      "n": 4,
+      "note": "HTTP 200",
+      "ok": true,
+      "path": "/api/doc/HELP.md",
+      "reason": "Next step as per the goal",
+      "status": 200,
+      "think_ms": 611,
+      "valid": true
+    },
+    {
+      "action": "read_sop",
+      "method": "GET",
+      "ms": 1,
+      "n": 5,
+      "note": "HTTP 200",
+      "ok": true,
+      "path": "/api/doc/SOP_CURRENT.md",
+      "reason": "Next step as per goal",
+      "status": 200,
+      "think_ms": 284,
+      "valid": true
+    },
+    {
+      "action": "done",
+      "n": 6,
+      "reason": "All required actions have been completed.",
+      "think_ms": 246
+    }
+  ]
+}
