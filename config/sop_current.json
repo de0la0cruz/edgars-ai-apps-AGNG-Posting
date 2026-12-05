@@ -49,7 +49,8 @@
   "login": "Continue with Facebook (owner)"
  },
  "youtube": {
-  "never_click_verify": true
+  "never_click_verify": true,
+  "visibility": "public"
  },
  "captions": {
   "verbatim": true,

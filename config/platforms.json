@@ -102,7 +102,8 @@
    "min_interval_min": 10,
    "vm_from": 109,
    "text": "yt",
-   "never_click_verify": true
+   "never_click_verify": true,
+   "visibility": "public"
   },
   "threads": {
    "label": "Threads",
